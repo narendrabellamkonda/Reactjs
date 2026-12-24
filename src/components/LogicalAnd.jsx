@@ -19,6 +19,7 @@ const LogicalAnd = () => {
             <h1>Specs</h1>
             <h2>Snapdragon 8 Gen5</h2>
             <h3>200Mp</h3>
+            <h3>Snapdragon</h3>
             <h3>battery 70000</h3>
             <h3>Display Amoled 4k</h3>
         </div>

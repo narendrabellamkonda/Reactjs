@@ -8,7 +8,7 @@ const Ternary = () => {
     }
   return (
     <>
-    <h1>{state ? "WELCOME TO DASHBOARD":"PLEASE LOGIN"}</h1>
+    <h1>{state ? "WELCOME TO DASHBOARD PAGE":"PLEASE LOGIN"}</h1>
     <button onClick={toggle}>{state ? "logout":"login"}</button>
     </>
   )
